@@ -1,0 +1,14 @@
+{
+    "type": "filament",
+    "filament_id": "GFB98",
+    "setting_id": "GFSB98_PHROZEN_00",
+    "name": "Phrozen ASA @Arco",
+    "from": "system",
+    "instantiation": "true",
+    "inherits": "fdm_filament_asa",
+    "compatible_printers": [
+        "Phrozen Arco 0.2 nozzle",
+        "Phrozen Arco 0.4 nozzle",
+        "Phrozen Arco 0.6 nozzle"
+    ]
+}

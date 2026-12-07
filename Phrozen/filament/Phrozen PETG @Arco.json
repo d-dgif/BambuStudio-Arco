@@ -1,0 +1,14 @@
+{
+    "type": "filament",
+    "filament_id": "GFG99",
+    "setting_id": "GFSG99_PHROZEN_00",
+    "name": "Phrozen PETG @Arco",
+    "from": "system",
+    "instantiation": "true",
+    "inherits": "fdm_filament_pet",
+    "compatible_printers": [
+        "Phrozen Arco 0.2 nozzle",
+        "Phrozen Arco 0.4 nozzle",
+        "Phrozen Arco 0.6 nozzle"
+    ]
+}

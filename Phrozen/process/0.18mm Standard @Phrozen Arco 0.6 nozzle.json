@@ -1,0 +1,16 @@
+{
+    "type": "process",
+    "setting_id": "GP_PHROZEN_015",
+    "name": "0.18mm Standard @Phrozen Arco 0.6 nozzle",
+    "from": "system",
+    "instantiation": "true",
+    "inherits": "fdm_process_common_0.6_nozzle",
+    "filename_format": "{input_filename_base}_{filament_type[0]}_{layer_height}_{print_time}.gcode",
+    "layer_height": "0.18",
+    "initial_layer_print_height": "0.3",
+    "support_top_z_distance": "0.18",
+    "support_bottom_z_distance": "0.18",
+    "compatible_printers": [
+        "Phrozen Arco 0.6 nozzle"
+    ]
+}
